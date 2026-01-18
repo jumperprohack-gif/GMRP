@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: gmrp-staff
+    env: python
+    startCommand: gunicorn wsgi:app
